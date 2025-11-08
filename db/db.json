@@ -1,0 +1,40 @@
+{
+  "todo": [
+    {
+      "id": "todo1",
+      "title": "learning",
+      "desc": "learning new topic",
+      "duration": "7 days"
+    },
+    {
+      "id": "15cb",
+      "title": "Python",
+      "desc": "Programming language",
+      "duration": "10 days"
+    },
+    {
+      "id": "8fec",
+      "title": "C programming",
+      "desc": "Programming language",
+      "duration": "15 days"
+    },
+    {
+      "id": "9676",
+      "title": "Javascript",
+      "desc": "Scripting language",
+      "duration": "20 days"
+    },
+    {
+      "id": "caa1",
+      "title": "Html",
+      "desc": "Hyper text markup language",
+      "duration": "10 days"
+    },
+    {
+      "id": "ccb5",
+      "title": "React",
+      "desc": "frontend Library",
+      "duration": "1 month"
+    }
+  ]
+}

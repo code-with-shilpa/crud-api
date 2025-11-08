@@ -1,0 +1,32 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+
+
+}
+h2 {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid white;
+}
+
+
+input {
+    display: block;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.form {
+    
+    background-color: pink;
+    border-radius: 10px;
+
+}
+form {
+    padding: 40px 50px;
+
+}
